@@ -123,6 +123,7 @@ experimental = true
 # home-level files
 "~/.aerospace.toml"   = { source = "/Users/leikoilja/Development/dotfiles/symlinks/.aerospace.toml" }
 "~/.agents" = { source = "/Users/leikoilja/Development/dotfiles/.agents" }
+"~/.config/opencode/agents" = { source = "/Users/leikoilja/Development/dotfiles/.agents/agents" }
 "~/.agignore"         = { source = "/Users/leikoilja/Development/dotfiles/symlinks/.agignore" }
 "~/.aliases"          = { source = "/Users/leikoilja/Development/dotfiles/symlinks/.aliases" }
 "~/.bashrc"           = { source = "/Users/leikoilja/Development/dotfiles/symlinks/.bashrc" }
