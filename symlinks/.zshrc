@@ -121,8 +121,8 @@ if [ -n "$NVIM_LISTEN_ADDRESS" ]; then
     export VISUAL="nvr -cc split --remote-wait +'set bufhidden=wipe'"
     export EDITOR="nvr -cc split --remote-wait +'set bufhidden=wipe'"
 else
-  export EDITOR='/opt/homebrew/bin/nvim'
-  export VISUAL='/opt/homebrew/bin/nvim'
+  export EDITOR="$(which nvim)"
+  export VISUAL="$(which nvim)"
 fi
 
 # https://github.com/jesseduffield/lazygit?tab=readme-ov-file#changing-directory-on-exit

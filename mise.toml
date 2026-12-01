@@ -50,6 +50,8 @@ yarn = "latest"
 yazi = "latest"
 yt-dlp = "latest"
 zoxide = "latest"
+"github:docker/sbx-releases" = "latest"
+bun = "1.3.13"
 
 [bootstrap.packages]
 "brew:angle-grinder" = "latest"
@@ -142,6 +144,7 @@ experimental = true
 "~/.config/television"       = { source = "/Users/leikoilja/Development/dotfiles/symlinks/television" }
 "~/.config/tmuxinator"       = { source = "/Users/leikoilja/Development/dotfiles/symlinks/tmuxinator" }
 "~/.config/worktrunk/config.toml" = { source = "/Users/leikoilja/Development/dotfiles/symlinks/worktrunk.toml" }
+"~/.zfunc"                   = { source = "/Users/leikoilja/Development/dotfiles/symlinks/.zfunc" }
 "~/.editorconfig"     = { source = "/Users/leikoilja/Development/dotfiles/symlinks/.editorconfig" }
 "~/.git-templates"    = { source = "/Users/leikoilja/Development/dotfiles/symlinks/.git-templates" }
 "~/.gitconfig"        = { source = "/Users/leikoilja/Development/dotfiles/symlinks/.gitconfig" }

@@ -1,0 +1,7 @@
+#compdef jbl
+
+_jbl_completion() {
+  eval $(env _TYPER_COMPLETE_ARGS="${words[1,$CURRENT]}" _JBL_COMPLETE=complete_zsh jbl)
+}
+
+compdef _jbl_completion jbl
