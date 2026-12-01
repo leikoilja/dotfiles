@@ -145,6 +145,7 @@ experimental = true
 "~/.config/tmuxinator"       = { source = "/Users/leikoilja/Development/dotfiles/symlinks/tmuxinator" }
 "~/.config/worktrunk/config.toml" = { source = "/Users/leikoilja/Development/dotfiles/symlinks/worktrunk.toml" }
 "~/.zfunc"                   = { source = "/Users/leikoilja/Development/dotfiles/symlinks/.zfunc" }
+"~/Library/Application Support/hex/settings.json" = { source = "/Users/leikoilja/Development/dotfiles/symlinks/hex-settings.json" }
 "~/.editorconfig"     = { source = "/Users/leikoilja/Development/dotfiles/symlinks/.editorconfig" }
 "~/.git-templates"    = { source = "/Users/leikoilja/Development/dotfiles/symlinks/.git-templates" }
 "~/.gitconfig"        = { source = "/Users/leikoilja/Development/dotfiles/symlinks/.gitconfig" }
