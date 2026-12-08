@@ -67,9 +67,9 @@
       "name": "Global",
       "post_processing": {
         "deadline_seconds": 30,
-        "enabled": false,
-        "model": null,
-        "prompt": "Rewrite the transcript into clear, natural text while preserving the speaker's intended meaning.",
+        "enabled": true,
+        "model": "anthropic/claude-haiku-5-5",
+        "prompt": "Fix punctuation, capitalization, and grammar mistakes in this dictation transcript. Add sentence breaks and punctuation where the speaker paused or the structure implies it. Keep the speaker's wording, tone, and meaning exactly as spoken - do not rephrase, summarize, or add/remove content.",
         "variant": null
       },
       "replacements": [],
@@ -112,7 +112,7 @@
     "clean_up_with_apple_intelligence": false,
     "clipboard_phrase": false,
     "clipboard_phrase_text": "my clipboard",
-    "confirm_long_cancels": false,
+    "confirm_long_cancels": true,
     "copy_capture_zip": false,
     "copy_dictation_audio": false,
     "copy_only": false,
@@ -127,8 +127,13 @@
     "gnome_annotate": false,
     "gnome_clipboard_restore": false,
     "gnome_meeting_capsules": false,
+    "groups": {
+      "dictation": true,
+      "meetings": true,
+      "output": true
+    },
     "hide_menu_bar_icon": false,
-    "history_stats": false,
+    "history_stats": true,
     "history_stats_strip": false,
     "hold_through_keys": false,
     "hud_bottom_gap": 24,
@@ -137,11 +142,11 @@
     "k_quant_models": false,
     "keep_microphone_open": false,
     "keep_microphone_open_seconds": 60,
-    "keep_on_clipboard": false,
+    "keep_on_clipboard": true,
     "keep_recordings": false,
     "learn_from_corrections": false,
     "live_chapters": false,
-    "live_text": false,
+    "live_text": true,
     "live_typing": false,
     "meeting_audio_source": false,
     "meeting_audio_source_choice": "all",
@@ -178,7 +183,7 @@
     "smart_spacing": false,
     "speakers_only": false,
     "spoken_formatting": false,
-    "spoken_symbols": false,
+    "spoken_symbols": true,
     "standalone_special_keys": false,
     "stop_any_call_recording": false,
     "stop_phrase": false,
@@ -199,23 +204,24 @@
   },
   "meetings": {
     "calendar": {
-      "connected": false,
+      "connected": true,
       "excluded_calendars": [],
       "lead_minutes": 1,
-      "remind": true
+      "remind": false
     },
     "default_policy": "ask",
-    "enabled": false,
+    "enabled": true,
     "export": {
-      "descriptive_filenames": false,
-      "notes_file": false
+      "descriptive_filenames": true,
+      "notes_file": true
     },
+    "opencode_model": "anthropic/claude-haiku-4-5-20251001",
     "output_folder": null,
     "providers": [],
     "recording_indicator_corner": "top_right",
     "show_recording_indicator": true,
     "stop_when_call_ends": false,
-    "summaries": "mac"
+    "summaries": "opencode"
   },
   "microphone": null,
   "migrations": [
@@ -225,7 +231,9 @@
     "meeting-retention-default",
     "meeting-summaries-choice",
     "meeting-labs-settings",
-    "yearly-stats-merge"
+    "yearly-stats-merge",
+    "scrawl-capture-settings",
+    "scrawl-routing-settings"
   ],
   "model_switch_hotkey": null,
   "model_switch_other": null,
