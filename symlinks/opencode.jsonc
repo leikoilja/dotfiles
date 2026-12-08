@@ -26,15 +26,6 @@
     { "action": "edit", "resource": "*", "effect": "ask" },
   ],
   "mcp": {
-    // "actual-budget": {
-    //   "type": "local",
-    //   "command": ["npx", "-y", "actual-mcp"],
-    //   "environment": {
-    //     "ACTUAL_SERVER_URL": "{env:ACTUAL_SERVER_URL}",
-    //     "ACTUAL_PASSWORD": "{env:ACTUAL_PASSWORD}",
-    //     "ACTUAL_BUDGET_SYNC_ID": "{env:ACTUAL_BUDGET_SYNC_ID}"
-    //   }
-    // }
   },
   "plugins": [
     "@mohak34/opencode-notifier@latest",
