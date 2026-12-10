@@ -9,7 +9,7 @@ else
     tmux = { "tmux", "new", "-As0" }
 end
 
-config.default_prog = tmux
+-- config.default_prog = tmux
 config.automatically_reload_config = true
 
 -- appearance --

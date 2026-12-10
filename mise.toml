@@ -120,6 +120,8 @@ bun = "1.3.13"
 "brew:zsh-autosuggestions" = "latest"
 "brew:zsh-syntax-highlighting" = "latest"
 
+# brew install minmaxcal
+
 [settings]
 experimental = true
 
@@ -152,6 +154,7 @@ experimental = true
 "~/.gitconfig"        = { source = "/Users/leikoilja/Development/dotfiles/symlinks/.gitconfig" }
 "~/.gitignore"        = { source = "/Users/leikoilja/Development/dotfiles/symlinks/.gitignore" }
 "~/.rgignore"         = { source = "/Users/leikoilja/Development/dotfiles/symlinks/.rgignore" }
+"~/Library/Application Support/tuios/config.toml" = { source = "/Users/leikoilja/Development/dotfiles/symlinks/tuios_config.toml" }
 
 # secrets (already gitignored in this repo)
 "~/.secrets" = { source = "/Users/leikoilja/Development/dotfiles/.secrets" }

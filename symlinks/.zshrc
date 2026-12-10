@@ -84,12 +84,6 @@ ZSH_THEME="agnoster"
 TOUCHBAR_GIT_ENABLED=true
 plugins=(fzf git pip python zsh-autosuggestions)
 
-# use vim zsh plguin only if nvim is not running
-if [[ -z "$NVIM" ]]; then
-  plugins+=(zsh-vi-mode)
-fi
-
-
 FPATH="$(brew --prefix)/share/zsh/site-functions:${FPATH}"
 
 source $ZSH/oh-my-zsh.sh
