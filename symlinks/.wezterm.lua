@@ -39,60 +39,20 @@ config.keys = {
         mods = 'CMD',
         action = wezterm.action.SendString("\x01\x78"),
     },
-    -- Navigate to tmux window 1 with Cmd+1
-    {
-        key = '1',
-        mods = 'CMD',
-        action = wezterm.action.SendString("\x01\x31"),  -- Send Ctrl+A followed by 1
-    },
-    -- Navigate to tmux window 2 with Cmd+2
-    {
-        key = '2',
-        mods = 'CMD',
-        action = wezterm.action.SendString("\x01\x32"),  -- Send Ctrl+A followed by 2
-    },
-    -- Navigate to tmux window 3 with Cmd+3
-    {
-        key = '3',
-        mods = 'CMD',
-        action = wezterm.action.SendString("\x01\x33"),  -- Send Ctrl+A followed by 3
-    },
-    -- Navigate to tmux window 4 with Cmd+4
-    {
-        key = '4',
-        mods = 'CMD',
-        action = wezterm.action.SendString("\x01\x34"),  -- Send Ctrl+A followed by 4
-    },
-    -- Navigate to tmux window 5 with Cmd+5
-    {
-        key = '5',
-        mods = 'CMD',
-        action = wezterm.action.SendString("\x01\x35"),  -- Send Ctrl+A followed by 5
-    },
-    -- Navigate to tmux window 6 with Cmd+6
-    {
-        key = '6',
-        mods = 'CMD',
-        action = wezterm.action.SendString("\x01\x36"),  -- Send Ctrl+A followed by 6
-    },
-    -- Navigate to tmux window 7 with Cmd+7
-    {
-        key = '7',
-        mods = 'CMD',
-        action = wezterm.action.SendString("\x01\x37"),  -- Send Ctrl+A followed by 7
-    },
-    -- Navigate to tmux window 8 with Cmd+8
-    {
-        key = '8',
-        mods = 'CMD',
-        action = wezterm.action.SendString("\x01\x38"),  -- Send Ctrl+A followed by 8
-    },
-    -- Navigate to tmux window 9 with Cmd+9
-    {
-        key = '9',
-        mods = 'CMD',
-        action = wezterm.action.SendString("\x01\x39"),  -- Send Ctrl+A followed by 9
-    },
+    -- Pass Cmd+1..9 through as raw Kitty keyboard protocol (CSI u) escape
+    -- codes, since WezTerm has no legacy encoding for Cmd on plain digits
+    -- and won't apply modifier-aware encoding to them on its own. tuios
+    -- decodes these directly to switch workspaces.
+    { key = '1', mods = 'CMD', action = wezterm.action.SendString("\x1b[49;9u") },
+    { key = '2', mods = 'CMD', action = wezterm.action.SendString("\x1b[50;9u") },
+    { key = '3', mods = 'CMD', action = wezterm.action.SendString("\x1b[51;9u") },
+    { key = '4', mods = 'CMD', action = wezterm.action.SendString("\x1b[52;9u") },
+    { key = '5', mods = 'CMD', action = wezterm.action.SendString("\x1b[53;9u") },
+    { key = '6', mods = 'CMD', action = wezterm.action.SendString("\x1b[54;9u") },
+    { key = '7', mods = 'CMD', action = wezterm.action.SendString("\x1b[55;9u") },
+    { key = '8', mods = 'CMD', action = wezterm.action.SendString("\x1b[56;9u") },
+    { key = '9', mods = 'CMD', action = wezterm.action.SendString("\x1b[57;9u") },
+
     -- Create a vertical split with Cmd+D
     {
         key = 'd',
