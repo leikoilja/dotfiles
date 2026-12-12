@@ -65,30 +65,15 @@ config.keys = {
         mods = 'CMD',
         action = wezterm.action.SendString("\x01\x2d"),  -- Send Ctrl+A followed by -
     },
-    -- Navigate left with Cmd+H
-    {
-        key = 'h',
-        mods = 'CMD',
-        action = wezterm.action.SendString("\x01\x68"),  -- Send Ctrl+A followed by h
-    },
-    -- Navigate down with Cmd+J
-    {
-        key = 'j',
-        mods = 'CMD',
-        action = wezterm.action.SendString("\x01\x6a"),  -- Send Ctrl+A followed by j
-    },
-    -- Navigate up with Cmd+K
-    {
-        key = 'k',
-        mods = 'CMD',
-        action = wezterm.action.SendString("\x01\x6b"),  -- Send Ctrl+A followed by k
-    },
-    -- Navigate right with Cmd+L
-    {
-        key = 'l',
-        mods = 'CMD',
-        action = wezterm.action.SendString("\x01\x6c"),  -- Send Ctrl+A followed by l
-    },
+    -- Pane navigation with Cmd+H/J/K/L, passed through as raw Kitty keyboard
+    -- protocol (CSI u) escape codes (cmd+letter has no legacy encoding).
+    -- tuios decodes these to move focus between panes.
+    { key = 'h', mods = 'CMD', action = wezterm.action.SendString("\x1b[104;9u") },
+    { key = 'j', mods = 'CMD', action = wezterm.action.SendString("\x1b[106;9u") },
+    { key = 'k', mods = 'CMD', action = wezterm.action.SendString("\x1b[107;9u") },
+    { key = 'l', mods = 'CMD', action = wezterm.action.SendString("\x1b[108;9u") },
+    -- Command palette with Cmd+P, same raw CSI-u passthrough as above.
+    { key = 'p', mods = 'CMD', action = wezterm.action.SendString("\x1b[112;9u") },
   }
 
 -- background

@@ -120,11 +120,14 @@
 [keybindings]
 leader_key = "ctrl+a"
 
+[keybindings.global]
+command_palette = ["super+p"]
+
 [keybindings.terminal_mode]
-terminal_focus_left = ["ctrl+h"]
-terminal_focus_right = ["ctrl+l"]
-terminal_focus_up = ["ctrl+k"]
-terminal_focus_down = ["ctrl+j"]
+terminal_focus_left = ["super+h"]
+terminal_focus_right = ["super+l"]
+terminal_focus_up = ["super+k"]
+terminal_focus_down = ["super+j"]
 switch_workspace_1 = ["super+1"]
 switch_workspace_2 = ["super+2"]
 switch_workspace_3 = ["super+3"]
@@ -171,6 +174,8 @@ hold_window_mode = ["rightsuper"]
 [keybindings.prefix_mode]
 prefix_session_switcher = ["s"]
 prefix_scrollback = []
+prefix_toggle_sidebar = []
+last_session = ["b"]
 
 [dock]
 left = ["mode", "session", "workspaces", "trail", "tape"]
