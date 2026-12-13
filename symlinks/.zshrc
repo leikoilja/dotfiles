@@ -3,6 +3,9 @@
 export PATH=$PATH:/opt/homebrew/bin/
 export PATH="/Applications/Postgres.app/Contents/Versions/latest/bin:$PATH"
 
+# mise itself lives here; must be on PATH before mise activate runs below
+export PATH="/Users/leikoilja/.local/bin:$PATH"
+
 # mise must activate before anything below calls a mise-managed tool
 eval "$(mise activate zsh)"
 
@@ -133,7 +136,6 @@ if [[ -n $VIRTUAL_ENV && -e "${VIRTUAL_ENV}/bin/activate" ]]; then
 fi
 
 # export PATH="$HOME/.poetry/bin:$PATH"
-export PATH="/Users/leikoilja/.local/bin:$PATH"
 
 export NVM_DIR=~/.nvm
 nvm() {
