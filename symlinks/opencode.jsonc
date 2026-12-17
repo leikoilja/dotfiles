@@ -26,6 +26,12 @@
     { "action": "edit", "resource": "*", "effect": "ask" },
   ],
   "mcp": {
+    "servers": {
+      "getdesign": {
+        "type": "remote",
+        "url": "https://getdesign.md/api/mcp"
+      }
+    }
   },
   "plugins": [
     "@mohak34/opencode-notifier@latest",

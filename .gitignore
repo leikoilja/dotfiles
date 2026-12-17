@@ -10,3 +10,5 @@ zmk-config-*
 symlinks/yazi/plugins/*
 symlinks/karabiner/automatic_backups/
 symlinks/.wakatime.cfg
+
+symlinks/mise/conf.d/jobylon*

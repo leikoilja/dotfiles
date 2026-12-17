@@ -1,3 +1,6 @@
+[settings]
+experimental = true
+
 [tools]
 hk = "1.44.3"
 ruff = "0.11.2"
@@ -165,9 +168,6 @@ node = "24"
 "brew:zsh-autosuggestions" = "latest"
 "brew:zsh-syntax-highlighting" = "latest"
 
-[settings]
-experimental = true
-
 [dotfiles]
 # home-level files
 "~/.aerospace.toml"   = { source = "/Users/leikoilja/Development/dotfiles/symlinks/.aerospace.toml" }
@@ -183,6 +183,8 @@ experimental = true
 "~/.config/gh-dash/config.yml" = { source = "/Users/leikoilja/Development/dotfiles/symlinks/gh-dash.yml" }
 "~/.config/karabiner"        = { source = "/Users/leikoilja/Development/dotfiles/symlinks/karabiner" }
 "~/.config/nvim"             = { source = "/Users/leikoilja/Development/dotfiles/symlinks/nvim" }
+"~/.config/mise/config.toml"  = { source = "/Users/leikoilja/Development/dotfiles/symlinks/mise/config.toml" }
+"~/.config/mise/conf.d/jobylon-bootstrap.toml" = { source = "/Users/leikoilja/Development/dotfiles/symlinks/mise/conf.d/jobylon-bootstrap.toml" }
 "~/.config/ohmyposh.json"    = { source = "/Users/leikoilja/Development/dotfiles/symlinks/ohmyposh/base.json" }
 "~/.config/opencode/cli.json" = { source = "~/Development/dotfiles/symlinks/opencode-cli.json" }
 "~/.config/opencode/opencode.jsonc" = { source = "/Users/leikoilja/Development/dotfiles/symlinks/opencode.jsonc" }
@@ -198,15 +200,3 @@ experimental = true
 "~/.gitignore"        = { source = "/Users/leikoilja/Development/dotfiles/symlinks/.gitignore" }
 "~/.rgignore"         = { source = "/Users/leikoilja/Development/dotfiles/symlinks/.rgignore" }
 "~/Library/Application Support/tuios/config.toml" = { source = "/Users/leikoilja/Development/dotfiles/symlinks/tuios_config.toml" }
-
-# secrets (already gitignored in this repo)
-"~/.secrets" = { source = "/Users/leikoilja/Development/dotfiles/.secrets" }
-"~/.ssh"     = { source = "/Users/leikoilja/Development/dotfiles/.secrets/.ssh" }
-"~/.tmuxinator.zsh"   = { source = "/Users/leikoilja/Development/dotfiles/symlinks/.tmuxinator.zsh" }
-"~/.wakatime.cfg"     = { source = "/Users/leikoilja/Development/dotfiles/symlinks/.wakatime.cfg" }
-"~/.wezterm.lua"      = { source = "/Users/leikoilja/Development/dotfiles/symlinks/.wezterm.lua" }
-"~/.zshenv"           = { source = "/Users/leikoilja/Development/dotfiles/symlinks/.zshenv" }
-"~/.zshrc"            = { source = "/Users/leikoilja/Development/dotfiles/symlinks/.zshrc" }
-
-# app-specific path, not under ~/.config
-"~/Library/Application Support/lazygit/config.yml" = { source = "/Users/leikoilja/Development/dotfiles/symlinks/.lazygit_config.yml" }

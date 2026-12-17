@@ -266,6 +266,7 @@
     "output_folder": null,
     "providers": [],
     "recording_indicator_corner": "top_right",
+    "recording_indicator_display": "1",
     "show_recording_indicator": true,
     "speaker_names": true,
     "stop_when_call_ends": false,
